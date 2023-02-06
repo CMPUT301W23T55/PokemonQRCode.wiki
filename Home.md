@@ -5,7 +5,7 @@ Welcome to the PokemonQRCode wiki!
 # Project Milestones
 
 ## Part 2 - Preparation
-* Project Board - show all tasks in progress
+* [Project Board - show all tasks in progress](https://github.com/orgs/CMPUT301W23T55/projects/2)
 * Product Backlog - list of user stories
 * UI Mockups/Storyboards - link to story boards
 * CRC Cards
