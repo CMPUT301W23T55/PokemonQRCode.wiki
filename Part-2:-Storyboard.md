@@ -21,7 +21,9 @@ The bottom-right button on the home screen will take the user to their profile, 
 
 The user can click any code on their profile to bring up more detailed information. They can see the picture they took of the location, make a comment about the code, see other players who have scanned the same code, and see where on the map the code was found. They can also click the bottom-right button to remove the code from their profile.
 ## Map
+![image](https://user-images.githubusercontent.com/122929359/218339815-7f381f8b-544c-496e-be27-c90f472007ae.png)
 
+The user can view a Google map view which shows all QR codes near them which have been geotagged previously. They can view a geotag to see a picture of the code, its score, and its distance.
 ## Leaderboard
 ![image](https://user-images.githubusercontent.com/122929359/218339425-dd261570-8324-4ec3-b6d4-992e8f635a72.png)
 
