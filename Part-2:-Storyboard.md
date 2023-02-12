@@ -23,4 +23,10 @@ The user can click any code on their profile to bring up more detailed informati
 ## Map
 
 ## Leaderboard
+![image](https://user-images.githubusercontent.com/122929359/218339425-dd261570-8324-4ec3-b6d4-992e8f635a72.png)
+
+The button with a trophy on the main screen will take the user to a leaderboard of all players' rankings. They can see several types of rankings and see where they place on the ladder. They can tap on a user and be taken to their profile.
 ## Other Users
+![image](https://user-images.githubusercontent.com/122929359/218339764-6e6837cc-1449-4b33-88fa-f363a5ee08cd.png)
+
+The user can search for other players by username and tap on them to see their profile.
