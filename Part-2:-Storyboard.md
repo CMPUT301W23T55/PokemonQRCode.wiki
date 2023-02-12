@@ -13,7 +13,14 @@ This is the screen that the user will see upon opening the app. They will see th
 Upon clicking the camera icon, the phone camera will open and begin scanning for QR codes. Once a code is detected, the user will be able to take a picture of the location, and decide whether to include geolocation.
 When the "Capture" button is pressed, the user will see the visual representation of the code, along with its name and score. The user can decide whether to add this code to their collection or discard it.
 ## User Profile
+![image](https://user-images.githubusercontent.com/122929359/218339145-ac9ad4c9-5074-43a7-9e66-177aaf10af15.png)
 
+The bottom-right button on the home screen will take the user to their profile, which shows them the list of codes they have collected, and their total stats. They can change how the codes are arranged, and the top-right button will allow them to input and see their social media information.
+## Viewing a Code
+![image](https://user-images.githubusercontent.com/122929359/218339311-610f977c-7d2a-441e-b10a-24fd02ab1f02.png)
+
+The user can click any code on their profile to bring up more detailed information. They can see the picture they took of the location, make a comment about the code, see other players who have scanned the same code, and see where on the map the code was found. They can also click the bottom-right button to remove the code from their profile.
 ## Map
+
 ## Leaderboard
 ## Other Users
