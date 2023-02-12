@@ -3,3 +3,9 @@
 [Link to high-res document](https://www.figma.com/file/vBscl7b5yWirv2xFmzsvKY/PokemonQRCode?node-id=0%3A1&t=f70Tt0BwucXXgfgS-1)
 
 # In-depth Overview
+## Main Screen
+## Scanning a Code
+## User Profile
+## Map
+## Leaderboard
+## Other Users
