@@ -1,4 +1,0 @@
-* Met over Discord
-* Discussed and started the UML for PokemonQRCode
-* Further divided Tasks among group members
-* Discussed possible implementation of the FireStore Database
