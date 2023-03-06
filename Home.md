@@ -9,5 +9,6 @@ Welcome to the PokemonQRCode wiki!
 * [Project Backlog - list of user stories](https://github.com/CMPUT301W23T55/PokemonQRCode/wiki/Part-2:-Product-Backlog)
 * [UI Mockups/Storyboards - link to story boards](https://github.com/CMPUT301W23T55/PokemonQRCode/wiki/Part-2:-Storyboard)
 * [CRC Cards](https://github.com/CMPUT301W23T55/PokemonQRCode/wiki/Part-2---CRC-Cards)
+* [Minutes](https://github.com/CMPUT301W23T55/PokemonQRCode/wiki/Minutes)
 ## Part 3 - Halfway Checkpoint
 ## Part 4 - Final Checkpoint
