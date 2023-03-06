@@ -1,4 +1,4 @@
-## March 4th
+## Minutes
 * Met over Discord
 * Discussed and started the UML for PokemonQRCode
 * Further divided Tasks among group members
