@@ -1,6 +1,5 @@
 ## Minutes
-* Met over Discord
-* Discussed and started the UML for PokemonQRCode
-* Further divided Tasks among group members
-* Discussed possible implementation of the FireStore Database
+
+[Minutes](https://github.com/CMPUT301W23T55/PokemonQRCode/wiki/March4)
+
 
