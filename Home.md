@@ -11,3 +11,6 @@ Welcome to the PokemonQRCode wiki!
 * [CRC Cards](https://github.com/CMPUT301W23T55/PokemonQRCode/wiki/Part-2---CRC-Cards)
 ## Part 3 - Halfway Checkpoint
 ## Part 4 - Final Checkpoint
+
+
+# Meeting Minutes
