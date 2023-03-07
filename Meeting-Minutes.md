@@ -22,3 +22,6 @@ US 07.02.01
 * Further divided Tasks among group members
 * Discussed possible implementation of the FireStore Database
 
+## March 7 (Lab Meeting)
+
+
