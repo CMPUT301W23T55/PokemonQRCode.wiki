@@ -14,3 +14,4 @@ Welcome to the PokemonQRCode wiki!
 
 
 # Meeting Minutes
+[Meeting Minutes](https://github.com/CMPUT301W23T55/PokemonQRCode/wiki/Meeting-Minutes)
