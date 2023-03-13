@@ -2,6 +2,9 @@
 
 [Link to high-res document](https://www.figma.com/file/vBscl7b5yWirv2xFmzsvKY/PokemonQRCode?node-id=0%3A1&t=f70Tt0BwucXXgfgS-1)
 
+# Login Activity
+![image](https://user-images.githubusercontent.com/122929359/224817141-de41632d-e62e-4bda-baf5-57d80de05238.png)
+Upon opening the app for the first time, the user can make an account which will give them a unique username and store their collected codes
 # In-depth Overview
 ## Main Screen
 ![image](https://user-images.githubusercontent.com/122929359/218338594-2b3e86ca-72d1-495e-ab80-e2f05268ac9b.png)
