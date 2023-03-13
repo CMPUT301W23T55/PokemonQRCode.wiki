@@ -12,7 +12,7 @@ Welcome to the PokemonQRCode wiki!
 ## Part 3 - Halfway Checkpoint
 * [UML](https://github.com/CMPUT301W23T55/PokemonQRCode/wiki/Part-3:-UML)
 * [Project Board - updated with completed user stories](https://github.com/orgs/CMPUT301W23T55/projects/2)
-[Storyboards - updated with Login activity](https://github.com/CMPUT301W23T55/PokemonQRCode/wiki/Part-2:-Storyboard)
+* [Storyboards - updated with Login activity](https://github.com/CMPUT301W23T55/PokemonQRCode/wiki/Part-2:-Storyboard)
 ## Part 4 - Final Checkpoint
 
 
