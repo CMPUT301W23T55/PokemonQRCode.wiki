@@ -1,6 +1,6 @@
-![image](https://user-images.githubusercontent.com/122929359/218337638-73447d29-e13f-4be9-985d-502558b944c9.png)
+![PokemonQRCode](https://user-images.githubusercontent.com/122929359/224817409-d762acd1-1102-41c6-b11e-b2161c62059b.png)
 
-[Link to high-res document](https://www.figma.com/file/vBscl7b5yWirv2xFmzsvKY/PokemonQRCode?node-id=0%3A1&t=f70Tt0BwucXXgfgS-1)
+[Link to high-res document](https://www.figma.com/file/vBscl7b5yWirv2xFmzsvKY/PokemonQRCode?node-id=0%3A1&t=OWcsf47j8blQeIPy-0)
 
 # Login Activity
 ![image](https://user-images.githubusercontent.com/122929359/224817141-de41632d-e62e-4bda-baf5-57d80de05238.png)
