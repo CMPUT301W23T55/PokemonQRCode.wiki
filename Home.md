@@ -7,12 +7,12 @@ Welcome to the PokemonQRCode wiki!
 ## Part 2 - Preparation
 * [Project Board - show all tasks in progress](https://github.com/orgs/CMPUT301W23T55/projects/2)
 * [Project Backlog - list of user stories](https://github.com/CMPUT301W23T55/PokemonQRCode/wiki/Part-2:-Product-Backlog)
-* [UI Mockups/Storyboards - link to story boards](https://github.com/CMPUT301W23T55/PokemonQRCode/wiki/Part-2:-Storyboard)
+* [UI Mockups/Storyboards - link to story [boards]()](https://github.com/CMPUT301W23T55/PokemonQRCode/wiki/Storyboard)
 * [CRC Cards](https://github.com/CMPUT301W23T55/PokemonQRCode/wiki/Part-2---CRC-Cards)
 ## Part 3 - Halfway Checkpoint
 * [UML](https://github.com/CMPUT301W23T55/PokemonQRCode/wiki/Part-3:-UML)
 * [Project Board - updated with completed user stories](https://github.com/orgs/CMPUT301W23T55/projects/2)
-* [Storyboards - updated with Login activity](https://github.com/CMPUT301W23T55/PokemonQRCode/wiki/Part-2:-Storyboard)
+* [Storyboards - updated with Login activity](https://github.com/CMPUT301W23T55/PokemonQRCode/wiki/Storyboard)
 ## Part 4 - Final Checkpoint
 
 
