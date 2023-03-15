@@ -22,6 +22,17 @@ US 07.02.01
 * Further divided Tasks among group members
 * Discussed possible implementation of the FireStore Database
 
-## March 7 (Lab Meeting)
+## March 7 Lab Meeting
+-will now meet on Tuesday's at 5:45pm over Discord
 
+## March 14 Lab Meeting
+PART 3 DEMO:
+-User stories are mostly good
+-Severe lack of intent tests and unit tests (need at least 10 intents + 20 units for final project)
+-Location + image saving has still not been implemented
+-Need to implement sorting a user’s codes from highest to lowest score
+
+PART 4 PREPARATION
+-Soft deadline of April 1st to have most implementation done
+-will set up meeting with new group members to decide user stories
 
