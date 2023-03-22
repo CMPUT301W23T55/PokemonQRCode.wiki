@@ -36,3 +36,10 @@ PART 4 PREPARATION
 -Soft deadline of April 1st to have most implementation done
 -will set up meeting with new group members to decide user stories
 
+## March 21 Lab Meeting
+-make sure to add unit tests after every new feature
+-carter and jawad working on leaderboards
+-lucas working on UI cleanliness
+-mo working on comments/profiles w/ sidharth
+-peter working on seeing other people who have scanned the same code
+-ryan working on google maps of codes
