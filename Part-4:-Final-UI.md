@@ -1,4 +1,6 @@
-![PokemonQRCode](https://user-images.githubusercontent.com/122929359/224817409-d762acd1-1102-41c6-b11e-b2161c62059b.png)
+
+![PokemonQRCode (1)](https://user-images.githubusercontent.com/122929359/229577196-19c2f8a8-47d2-4d61-9389-d4da61c5a26a.png)
+
 
 [Link to high-res document](https://www.figma.com/file/vBscl7b5yWirv2xFmzsvKY/PokemonQRCode?node-id=0-1&t=LA7h2jAhP8YHDEiq-0)
 
