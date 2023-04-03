@@ -14,7 +14,7 @@ Welcome to the PokemonQRCode wiki!
 * [Project Board - updated with completed user stories](https://github.com/orgs/CMPUT301W23T55/projects/2)
 * [Storyboards - updated with Login activity](https://github.com/CMPUT301W23T55/PokemonQRCode/wiki/Storyboard)
 ## Part 4 - Final Checkpoint
-
-
+* [Final UI Mockups](https://github.com/CMPUT301W23T55/PokemonQRCode/wiki/Part-4:-Final-UI)
+* [Project Board - updated with completed user stories](https://github.com/orgs/CMPUT301W23T55/projects/2)
 # Meeting Minutes
 [Meeting Minutes](https://github.com/CMPUT301W23T55/PokemonQRCode/wiki/Meeting-Minutes)
